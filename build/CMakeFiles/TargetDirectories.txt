@@ -1,0 +1,3 @@
+D:/c++/laba6/build/CMakeFiles/numgen.dir
+D:/c++/laba6/build/CMakeFiles/ALL_BUILD.dir
+D:/c++/laba6/build/CMakeFiles/ZERO_CHECK.dir
